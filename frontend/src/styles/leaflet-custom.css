@@ -1,0 +1,145 @@
+/* Leaflet Custom Styles for Admin Dashboard */
+
+/* Map container styling */
+.gis-map-wrapper {
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.gis-map-wrapper .leaflet-container {
+    background: #1a1a2e;
+    font-family: inherit;
+}
+
+/* Custom marker styling */
+.custom-marker {
+    background: transparent;
+    border: none;
+}
+
+/* Popup styling to match admin theme */
+.leaflet-popup-content-wrapper {
+    background: rgba(31, 41, 55, 0.95);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    padding: 0;
+}
+
+.leaflet-popup-content {
+    margin: 0;
+    padding: 16px;
+    color: #fff;
+}
+
+.popup-content h4 {
+    margin: 0 0 8px 0;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.popup-type {
+    margin: 8px 0;
+}
+
+.popup-address {
+    color: #9ca3af;
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+.popup-reward {
+    color: #10b981;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.popup-coords {
+    color: #6b7280;
+    font-size: 11px;
+    margin: 8px 0 0 0;
+    font-family: monospace;
+}
+
+.leaflet-popup-tip {
+    background: rgba(31, 41, 55, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Zoom controls styling */
+.leaflet-control-zoom {
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 8px !important;
+    overflow: hidden;
+}
+
+.leaflet-control-zoom a {
+    background: rgba(31, 41, 55, 0.9) !important;
+    color: #fff !important;
+    border: none !important;
+    backdrop-filter: blur(10px);
+}
+
+.leaflet-control-zoom a:hover {
+    background: rgba(99, 102, 241, 0.8) !important;
+}
+
+/* Attribution styling */
+.leaflet-control-attribution {
+    background: rgba(31, 41, 55, 0.8) !important;
+    color: #9ca3af !important;
+    border-radius: 4px;
+    font-size: 10px;
+}
+
+.leaflet-control-attribution a {
+    color: #6366f1 !important;
+}
+
+/* Badge styling for popup */
+.badge {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.badge-gym {
+    background: rgba(99, 102, 241, 0.2);
+    color: #6366f1;
+    border: 1px solid rgba(99, 102, 241, 0.3);
+}
+
+.badge-food {
+    background: rgba(16, 185, 129, 0.2);
+    color: #10b981;
+    border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.badge-coffee {
+    background: rgba(245, 158, 11, 0.2);
+    color: #f59e0b;
+    border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+/* Map click cursor */
+.leaflet-container.clickable-map {
+    cursor: crosshair !important;
+}
+
+/* Loading state */
+.map-loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 500px;
+    background: rgba(31, 41, 55, 0.5);
+    border-radius: 12px;
+    color: #9ca3af;
+}
